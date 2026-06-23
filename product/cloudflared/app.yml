@@ -1,0 +1,6 @@
+tunnel: 199aa439-ff03-447f-a0dc-449b143f5e1e
+credentials-file: /etc/cloudflared/creds.json
+ingress:
+  - hostname: aieos-app.stylic.ai
+    service: http://frontend-org:3000
+  - service: http_status:404

@@ -1,0 +1,2 @@
+-r ../../shared/base_requirements.txt
+email-validator==2.2.0

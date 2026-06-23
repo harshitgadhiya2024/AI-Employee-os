@@ -1,0 +1,6 @@
+tunnel: daac3d68-0fb2-4b0f-b45f-dd0ac2aaa788
+credentials-file: /etc/cloudflared/creds.json
+ingress:
+  - hostname: aieos-api.stylic.ai
+    service: http://api-gateway:8000
+  - service: http_status:404

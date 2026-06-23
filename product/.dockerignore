@@ -1,0 +1,14 @@
+**/__pycache__
+**/*.pyc
+**/*.pyo
+**/.pytest_cache
+**/.mypy_cache
+**/.venv
+**/venv
+**/node_modules
+**/.next
+.env
+.git
+.gitignore
+*.md
+tests/

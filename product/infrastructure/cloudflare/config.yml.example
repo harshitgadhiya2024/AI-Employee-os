@@ -1,0 +1,13 @@
+# Named Cloudflare Tunnel config (production — requires Cloudflare account + domain)
+# Copy to ~/.cloudflared/config.yml after: cloudflared tunnel create ai-employee-os
+
+tunnel: ai-employee-os
+credentials-file: /etc/cloudflared/credentials.json
+
+ingress:
+  # Replace with your domain — e.g. app.yourcompany.com
+  - hostname: app.yourcompany.com
+    service: http://localhost:3000
+  - hostname: api.yourcompany.com
+    service: http://localhost:8000
+  - service: http_status:404
